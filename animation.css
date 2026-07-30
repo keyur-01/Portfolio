@@ -1,0 +1,315 @@
+/*==================================================
+KB STUDIO PORTFOLIO
+ANIMATIONS
+==================================================*/
+
+
+/*========================
+FADE ANIMATIONS
+========================*/
+
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+@keyframes fadeLeft{
+
+from{
+
+opacity:0;
+
+transform:translateX(-50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+
+
+@keyframes fadeRight{
+
+from{
+
+opacity:0;
+
+transform:translateX(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+
+
+/*========================
+FLOATING EFFECT
+========================*/
+
+
+@keyframes floating{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-20px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+
+/*========================
+GLOW EFFECT
+========================*/
+
+
+@keyframes glow{
+
+0%{
+
+box-shadow:0 0 10px rgba(0,229,255,.2);
+
+}
+
+
+50%{
+
+box-shadow:0 0 40px rgba(0,229,255,.5);
+
+}
+
+
+100%{
+
+box-shadow:0 0 10px rgba(0,229,255,.2);
+
+}
+
+}
+
+
+
+
+
+/*========================
+LOADER
+========================*/
+
+
+@keyframes loading{
+
+from{
+
+width:0;
+
+}
+
+to{
+
+width:100%;
+
+}
+
+}
+
+
+
+
+
+/*========================
+HERO ANIMATION
+========================*/
+
+
+.hero-tag{
+
+animation:fadeLeft .8s ease forwards;
+
+}
+
+
+
+.hero h1{
+
+animation:fadeLeft 1s ease forwards;
+
+}
+
+
+
+.hero h2{
+
+animation:fadeLeft 1.2s ease forwards;
+
+}
+
+
+
+.hero p{
+
+animation:fadeLeft 1.4s ease forwards;
+
+}
+
+
+
+.hero-buttons{
+
+animation:fadeUp 1.5s ease forwards;
+
+}
+
+
+
+.hero-image{
+
+animation:
+
+fadeRight 1.2s ease forwards,
+floating 6s infinite ease-in-out;
+
+}
+
+
+
+
+
+/*========================
+CARD ANIMATION
+========================*/
+
+
+.skill-card,
+.service-card,
+.portfolio-card{
+
+transition:
+
+transform .4s ease,
+box-shadow .4s ease;
+
+}
+
+
+
+.skill-card:hover,
+.service-card:hover{
+
+animation:glow 2s infinite;
+
+}
+
+
+
+
+/*========================
+SCROLL REVEAL
+========================*/
+
+
+.reveal{
+
+opacity:0;
+
+transform:translateY(40px);
+
+transition:
+
+all .8s ease;
+
+}
+
+
+
+.reveal.active{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+
+
+/*========================
+BUTTON EFFECT
+========================*/
+
+
+.btn-primary:hover{
+
+animation:glow 1.5s infinite;
+
+}
+
+
+
+
+/*========================
+LIGHTBOX ANIMATION
+========================*/
+
+
+.lightbox{
+
+transition:
+
+opacity .4s ease,
+visibility .4s ease;
+
+}
+
+
+.lightbox.show .lightbox-content{
+
+animation:fadeUp .5s ease;
+
+}
